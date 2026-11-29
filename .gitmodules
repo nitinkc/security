@@ -4,9 +4,6 @@
 [submodule "api-security"]
 	path = api-security
 	url = https://github.com/nitinkc/api-security.git
-[submodule "Enterprise-security-FDE"]
-	path = Enterprise-security-FDE
-	url = https://github.com/nitinkc/Enterprise-security-FDE.git
 [submodule "spring-security-reference"]
 	path = spring-security-reference
 	url = https://github.com/nitinkc/spring-security-reference.git
