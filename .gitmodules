@@ -4,3 +4,6 @@
 [submodule "spring-security-reference"]
 	path = spring-security-reference
 	url = https://github.com/nitinkc/spring-security-reference.git
+[submodule "security-fundamentals"]
+	path = security-fundamentals
+	url = https://github.com/nitinkc/security-fundamentals.git
